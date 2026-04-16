@@ -194,7 +194,7 @@ def store_summary(grp):
 
     return pd.Series({
         'PRIORITY':          priority,
-        'STORE_CODE':       'STORE_CODE': grp.name,
+        'STORE_CODE':        grp.name,
         'COUNTRY':           country,
         'TOTAL_CHATS_7D':    len(grp),
         'UNREPLIED':         unreplied,
